@@ -1,4 +1,4 @@
-It assumes that you have already installed and set the `react-native` environment up. The whole process contains 4 simple steps.
+This instruction assumes that you have already installed and set the `react-native` environment up. The whole process contains 4 simple steps.
 
 # :cloud: Clone
 
