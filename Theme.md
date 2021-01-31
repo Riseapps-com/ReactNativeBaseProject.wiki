@@ -48,6 +48,7 @@ export default styleSheetFactory(theme => ({
     color: theme.text,
   },
 });
+```
 3) `import themedStyles from './styles'` in the component's file;
 4) Use `useTheme` hook:
 ```
