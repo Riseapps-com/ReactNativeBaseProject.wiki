@@ -1,11 +1,11 @@
 # Follow the next steps:
-1) Follow **Step 1: Environment Setup** from [here](https://github.com/wix/Detox/blob/master/docs/Introduction.GettingStarted.md);
-2) Edit the project name [here](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/config/e2e.js);
-3) Setup the emulator for Android and edit its name [here](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/config/e2e.js);
-4) Setup the simulator for iOS and edit its UDID and name [here](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/config/e2e.js), here is the [link](https://stackoverflow.com/questions/6952279/how-to-check-device-id-of-iphone-simulator) how to find the UDID of a simulator;
-5) Run one of the scripts from [package.json](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/package.json)
+1) Follow **Step 1: Environment Setup** from [detox configuration](https://github.com/wix/Detox/blob/master/docs/Introduction.GettingStarted.md);
+2) Edit the project name in [config/e2e.js](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/config/e2e.js);
+3) Setup the emulator for Android and edit its name in [config/e2e.js](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/config/e2e.js);
+4) Setup the simulator for iOS and edit its UDID and name in [config/e2e.js](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/config/e2e.js). You can also find [here](https://stackoverflow.com/questions/6952279/how-to-check-device-id-of-iphone-simulator) how to find out the UDID of your simulator;
+5) Run one of the scripts from [package.json](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/package.json).
 
-# e2e scripts:
+# Scripts:
 | Script | Description |
 | :--- | :--- |
 | e2e | Runs e2e tests for the full application (without simulator visualization on iOS). |
