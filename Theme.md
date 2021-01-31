@@ -70,3 +70,6 @@ In order to use this hook correctly, follow the steps below:
 const images = useImages();
 ```
 2) Use the object with the images.
+
+# Navigation notes
+In order to support dynamic colors for the navigation components (like toolbars, bottom tabs, etc.) `ThemeProvider` is used. Just wrap the main container of the application in this HOC.
