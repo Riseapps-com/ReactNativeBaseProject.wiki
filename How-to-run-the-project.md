@@ -4,7 +4,7 @@ It assumes that you have already installed and set the `react-native` environmen
 
 Copy the project via HTTPS running this command:
 
-`git clone https://github.com/Bonliva/MentalHealthApp.git`
+`git clone https://github.com/Riseapps-com/ReactNativeBaseProject.git`
 
 # :computer: Install dependencies
 
