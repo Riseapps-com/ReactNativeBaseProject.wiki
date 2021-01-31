@@ -1,10 +1,10 @@
-# Intro
+# :information_desk_person: Intro
 The application supports multiple themes based on the device theme for both platforms. 
 
-# Colors
+# :art: Colors
 Use the [colors.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/theme/colors.ts) file in order to add colors. It's recommended to keep the app's colors in this file in order not to repeat them. Otherwise, it'll be impossible to implement multi theming correctly. If you don't know how to choose the name for a color then there is a useful [tool](https://chir.ag/projects/name-that-color/#6195ED) for this.
 
-# Theme
+# :first_quarter_moon: Theme
 The next type is used in order to describe the application theme:
 ```
 export type Theme = {
@@ -76,3 +76,6 @@ In order to support dynamic colors for the navigation components (like toolbars,
 
 # Sizes
 A good practice throughout working with sizes is to keep them in a single file. In the future, it'll be possible to make global changes from a single place. It also helps us to standardize the sizes for the whole application. Use this [file](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/theme/sizes.ts) in order to keep all the sizes.
+
+# :closed_book::green_book::blue_book: Examples
+The base project contains a lot of working examples, use this [folder](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/ui/components/Text) as a reference.
