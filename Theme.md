@@ -38,7 +38,8 @@ export type Theme = {
 You could also extend your own theme type.
 
 # useTheme
-`useTheme` is a hook that was developed in order to support dynamic changes for the app's theme. It also makes it possible to use `StyleSheet`.
+`useTheme` is a hook that was developed in order to support dynamic changes for the app's theme. It also makes it possible to use `StyleSheet` dynamically.
+
 In order to use this hook correctly, follow the steps below:
 1) Create `styles.ts` file in the component's folder;
 2) Use `styleSheetFactory` function from the `theme` module:
@@ -54,6 +55,6 @@ export default styleSheetFactory(theme => ({
 ```
 const [styles, theme, resolvedName] = useTheme(themedStyles);
 ```
-* `styles` - the style sheet object that is used for styling;
-* `theme` - the object that contains theme's colors;
-* `resolvedName` - the name of theme;
+* `styles` - is a style sheet object that is used for styling;
+* `theme` - is an object that contains theme's colors;
+* `resolvedName` - is a name of the current theme;
