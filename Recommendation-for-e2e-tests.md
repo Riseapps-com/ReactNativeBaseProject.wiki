@@ -2,7 +2,7 @@
 One of the most popular ways how to find a component during a test scenario is to use its `testID` property. Each component from the `react-native` library has this property and a lot of 3rd party libraries provide us with the components that also have this property. A good practice is to have a separate file and keep test IDs there. In this project, you can find the object that keeps test IDs for the whole application in [config/config.js](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/config/config.ts).
 You can choose a suitable name for each component, there are no strict restrictions.
 
-# Folder which keeps the tests
+# Folder that keeps the tests
 In this project `__e2e__` folder in the root directory keeps all the files related to e2e testing. It doesn't make any sense to keep test files in the main part of the application since it's challenging to connect them to the specific files as opposed to the unit tests.
 
 # Naming
