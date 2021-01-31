@@ -1,6 +1,6 @@
-The next steps assume that you have already installed and set `react-native` up.
+It assumes that you have already installed and set the `react-native` environment up. The whole process contains 4 simple steps.
 
-# Installation
+# Clone
 
 Copy the project via HTTPS running this command:
 
@@ -14,7 +14,7 @@ Copy the project via HTTPS running this command:
 
 `cd ios && pod install && cd ..`
 
-# Run
+# :rocket: Run
 
 Run one of the next commands in order to start the application in a development environment:
 
