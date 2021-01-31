@@ -58,3 +58,15 @@ const [styles, theme, resolvedName] = useTheme(themedStyles);
 * `styles` - is a style sheet object that is used for styling;
 * `theme` - is an object that contains theme's colors;
 * `resolvedName` - is a name of the current theme;
+
+# useImages
+`useImages` is a hook that was developed in order to support different images based on the current theme.
+
+If you want to add a new image to the project then add it to `light` and `dark` images in this [file](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/assets/images/images.ts).
+
+In order to use this hook correctly, follow the steps below:
+1) Use `useImages` hook:
+```
+const images = useImages();
+```
+2) Use the object with the images.
