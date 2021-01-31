@@ -1,0 +1,36 @@
+# Intro
+The application supports multiple themes based on the device theme for both platforms. 
+
+# Colors
+Use the [colors.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/theme/colors.ts) file in order to add colors. It's recommended to keep the app's colors in this file in order not to repeat them. Otherwise, it'll be impossible to implement multi theming correctly. If you don't know how to choose the name for a color then there is a useful [tool](https://chir.ag/projects/name-that-color/#6195ED) for this.
+
+# Theme
+The next type is used in order to describe the application theme:
+```
+export type Theme = {
+  primary: string;
+  accent: string;
+  background: string;
+  surface: string;
+  error: string;
+  text: string;
+  secondaryText: string;
+  separator: string;
+  disabled: string;
+  placeholder: string;
+  backdrop: string;
+  notification: string;
+};
+```
+`primary` - primary color for your app, usually your brand color;
+`accent` - secondary color for your app which complements the primary color;
+`background` - background color for pages, such as lists;
+`surface` - background color for elements containing content, such as cards;
+`error` - color for 
+`text` - main color for app's text;
+`secondaryText` - secondary color for app's text;
+`separator` - color is used for separators;
+`disabled` - color for disabled elements;
+`placeholder` - color for placeholder text, such as input placeholder;
+`backdrop` - color for backdrops of various components such as modals;
+`notification` - color is used for notification's color;
