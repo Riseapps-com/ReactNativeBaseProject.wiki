@@ -77,5 +77,5 @@ In order to support dynamic colors for the navigation components (like toolbars,
 # Sizes
 A good practice throughout working with sizes is to keep them in a single file. In the future, it'll be possible to make global changes from a single place. It also helps us to standardize the sizes for the whole application. Use this [file](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/theme/sizes.ts) in order to keep all the sizes.
 
-# 🟥🟢🟦  Examples
+# 📚 Examples
 The base project contains a lot of working examples, use this [folder](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/ui/components/Text) as a reference.
