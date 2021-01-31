@@ -73,3 +73,6 @@ const images = useImages();
 
 # Navigation notes
 In order to support dynamic colors for the navigation components (like toolbars, bottom tabs, etc.) `ThemeProvider` is used. Just wrap the main container of the application in this HOC.
+
+# Sizes
+A good practice throughout working with sizes is to keep them in a single file. In the future, it'll be possible to make global changes from a single place. It also helps us to standardize the sizes for the whole application. Use this [file](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/theme/sizes.ts) in order to keep all the sizes.
