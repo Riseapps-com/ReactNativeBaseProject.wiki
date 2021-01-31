@@ -33,7 +33,7 @@ export type Theme = {
 * `disabled` - color for disabled elements;
 * `placeholder` - color for placeholder text, such as input placeholder;
 * `backdrop` - color for backdrops of various components such as modals;
-* `notification` - color is used for notification's color;
+* `notification` - color is used for notification's color.
 
 You could also extend your own theme type.
 
