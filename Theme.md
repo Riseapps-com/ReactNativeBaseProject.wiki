@@ -1,5 +1,5 @@
 # 💁‍♂️ Intro
-The application supports multiple themes based on the device theme for both platforms. 
+The application supports multi theming based on the device theme for both platforms. 
 
 # 🎨 Colors
 Use the [colors.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/theme/colors.ts) file in order to add colors. It's recommended to keep the app's colors in this file in order not to repeat them. Otherwise, it'll be impossible to implement multi theming correctly. If you don't know how to choose the name for a color then there is a useful [tool](https://chir.ag/projects/name-that-color/#6195ED) for this.
