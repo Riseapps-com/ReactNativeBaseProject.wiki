@@ -7,3 +7,6 @@
 # Tools
 For iOS, this nice [tool](https://appicon.co/) might be used in order to generate app icons.
 For Android, if you don't have Android Studio or don't want to use it, then you could use this [tool](https://romannurik.github.io/AndroidAssetStudio/index.html).
+
+# Examples
+You may find the complete examples for [Android](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/android/app/src/main/res) and [iOS](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/ios/ReactNativeBaseProject/Images.xcassets/AppIcon.appiconset).
