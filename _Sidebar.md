@@ -1,5 +1,5 @@
 - [Getting Started](Getting-Started)
-- [Code Hugiene](Code-Hugine)
+- [Code Hygiene](Code-Hugine)
 - [Project Structure](Project-Structure)
 - [Native Projects](Native-Projects)
 - [Assets](Theme)
