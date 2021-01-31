@@ -1,1 +1,27 @@
-Yo
+The next steps assume that you have already installed and set `react-native` up.
+
+# Installation
+
+Copy the project via HTTPS running this command:
+
+`git clone https://github.com/Bonliva/MentalHealthApp.git`
+
+# Install dependencies
+
+`yarn install`
+
+# Install native dependencies
+
+`cd ios && pod install && cd ..`
+
+# Run
+
+Run one of the next commands in order to start the application in a development environment:
+
+```
+// Install the application on an Android device
+react-native run-android
+
+// Install the application on an IOS device
+react-native run-ios
+```
