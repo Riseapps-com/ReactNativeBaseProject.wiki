@@ -19,9 +19,9 @@ Copy the project via HTTPS running this command:
 Run one of the next commands in order to start the application in a development environment:
 
 ```
-// Install the application on an Android device
+// Install the application on Android
 react-native run-android
 
-// Install the application on an IOS device
+// Install the application on iOS
 react-native run-ios
 ```
