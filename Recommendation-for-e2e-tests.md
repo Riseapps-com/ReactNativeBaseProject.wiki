@@ -6,7 +6,7 @@ You can choose a suitable name for each component, there are no strict restricti
 In this project **__e2e__** folder in the root directory keeps all the files related to e2e testing. It doesn't make any sense to keep test files in the main part of the application since it's challenging to connect them to the specific files as opposed to the unit tests.
 
 # Naming
-You are free to name test scenarios as you wish, but they should contain **.e2e** in their names and the file resolution should be ending with **.ts**. You can simply edit **testRegex** configuration in [__e2e__/config.json](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/__e2e__/config.json). If you are going to cover the project with unit tests simultaneously, don't put the **.test** part to e2e test scenarios since they may have conflicts with unit tests.
+You are free to name test scenarios as you wish, but they should contain **.e2e** in their names and the file resolutions should be ending with **.ts**. You can simply edit **testRegex** configuration in [__e2e__/config.json](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/__e2e__/config.json). If you are going to cover the project with unit tests simultaneously, don't add the **.test** part to e2e test scenarios since they may have conflicts with unit tests.
 
 # Examples
 The project is fully covered with e2e tests and you can find a bunch of examples in [__e2e__](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/__e2e__) directory.
