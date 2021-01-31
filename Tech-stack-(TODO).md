@@ -10,3 +10,4 @@
 | Dev environment for UI components | [storybook](https://github.com/storybookjs/storybook) |
 | Git hooks | [husky]() + [lint-staged]() |
 | Unit tests | [jest]() + @testing-library() |
+| Linters |
