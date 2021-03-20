@@ -12,5 +12,5 @@
 | `e2e:withSimulator` | Runs e2e tests for the full application (with simulator visualization on iOS). |
 | `e2e:ios` | Runs e2e tests for the full application on iOS (without simulator visualization). | 
 | `e2e:ios:withSimulator` | Runs e2e tests for the full application on iOS (without simulator visualization). |
-| e2e:android | Runs e2e tests for the full application on Android. |
-| detox:clean | Cleans the cache of detox framework. |
+| `e2e:android` | Runs e2e tests for the full application on Android. |
+| `detox:clean` | Cleans the cache of detox framework. |
