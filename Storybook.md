@@ -10,7 +10,7 @@ If you would like to test some component using `Storybook` then you should follo
 # 👴 Best practices
 If you are developing a component using `Storybook` then try to check the next cases:
 1) Expected props;
-2) Unexpected props (if you need to process undefined or null variables);
+2) Unexpected props (if you need to process `undefined` or `null` variables);
 3) Different length of strings for the `Text` in order to make sure that they are cut correctly;
 4) Without optional props.
 
