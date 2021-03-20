@@ -4,7 +4,7 @@ Even if your application supports only 1 language, it's a good practice to lay t
 # 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Translations
 Try to follow the next rules, but remember, that some of them might be changed or improved for the specific project, based on the internal discussions:
 1) The files with translations should be kept in `JSON` format;
-2) They should be named using language tags e.g. `en/de/etc.`;
+2) They should be named using language tags e.g. `en/de` etc.;
 3) Try to use `camelCase` for the keys of translation strings e.g. `"userName": "User name"`. In the future, it'll be easier to use dynamic translations.
 
 # 🐎 Usage
