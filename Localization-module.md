@@ -25,5 +25,5 @@ const someString = I18n.t('userName');
 
 # 🇩🇪 New language
 If you would like to add a new language to the application, then you need to follow the next steps:
-1) Add a new JSON file with translated strings to this [folder]("https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/localization/translations"). It should be the copy of the file with the main language, so the keys should be the same, but the values should be different;
-2) Import the newly created file and add it to the `translations` object, by the example in this [file]("https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/localization/translations/index.ts").
+1) Add a new JSON file with translated strings to this [folder](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/localization/translations). It should be the copy of the file with the main language, so the keys should be the same, but the values should be different;
+2) Import the newly created file and add it to the `translations` object, by the example in this [file](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/localization/translations/index.ts).
