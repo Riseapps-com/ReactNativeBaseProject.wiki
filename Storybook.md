@@ -5,7 +5,7 @@
 If you would like to test some component using `Storybook` then you should follow the next rules:
 1) Create `__stories__` folder in the component's folder;
 2) Create a file with the resolution `.stories`, e.g. `MyComponent.stories.tsx`. Otherwise it won't be added to `Storybook` with [react-native-storybook-loader](https://github.com/elderfo/react-native-storybook-loader);
-3) Add a couple of stories for the component with `storiesOf('MyComponents', module)` and `add('test case', function)`.
+3) Add a couple of stories for the component with `storiesOf` and `add`.
 
 # 👴 Best practices
 If you are developing a component using `Storybook` then try to check the next cases:
