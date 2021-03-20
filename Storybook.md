@@ -1,5 +1,5 @@
 # ℹ️ Intro
-`Storybook` is an open-source tool for developing UI components in isolation for React, Vue, Angular, and more. It makes building stunning UIs organized and efficient.
+[Storybook](https://storybook.js.org/) is an open-source tool for developing UI components in isolation for React, Vue, Angular, and more. It makes building stunning UIs organized and efficient.
 
 # 📝 Rules
 If you would like to test some component using `Storybook` then you should follow the next rules:
@@ -21,8 +21,8 @@ Go to this [file](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/ma
 | Script | Description |
 | :--- | :--- |
 | `prestorybook ` | Generates [storyLoader.js](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/storybook/generated/storyLoader.js) and adds a newly created story to Storybook. |
-| `storybook ` | Runs Storybook in the browser and makes it possible to control the components from the browser. |
-| `build-storybook` | Builds Storybook. | 
+| `storybook ` | Runs `Storybook` in the browser and makes it possible to control the components from the browser. |
+| `build-storybook` | Builds `Storybook`. | 
 
 # 📁 Examples
 Use [CountriesListItem.stories.tsx](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/countries/components/CountriesListItem/__stories__/CountriesListItem.stories.tsx) as a reference.
