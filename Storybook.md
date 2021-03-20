@@ -20,7 +20,7 @@ Go to this [file](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/ma
 # 🔨 Scripts
 | Script | Description |
 | :--- | :--- |
-| `prestorybook ` | Generates [storyLoader.js](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/storybook/generated/storyLoader.js) and adds a newly created story to Storybook. |
+| `prestorybook ` | Generates [storyLoader.js](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/storybook/generated/storyLoader.js) and adds a newly created story to `Storybook`. |
 | `storybook ` | Runs `Storybook` in the browser and makes it possible to control the components from the browser. |
 | `build-storybook` | Builds `Storybook`. | 
 
