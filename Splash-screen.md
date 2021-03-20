@@ -1,5 +1,5 @@
 # 🤔 Intro
-In fact, a splash screen is required for each application, in the case with react-native, this is an overlay for the user while the native resources are being loaded. Basically, the most common implementation is a simple screen with the primary color of the product and the brand logo in the center. In this case, it's enough to use a native splash screen without any 3rd party solutions. But, if you need more complex logic or some animations then you'll have to use a 3rd party solution.
+In fact, a splash screen is required for each application, in the case with `react-native`, this is an overlay for the user while the native resources are being loaded. Basically, the most common implementation is a simple screen with the primary color of the product and the brand logo in the center. In this case, it's enough to use a native splash screen without any 3rd party solutions. But, if you need more complex logic or some animations then you'll have to use a 3rd party solution.
 
 # ☎️ Native implementation
 Actually, the base project has the implementation for the native splash screens for both platforms and it might be enough to change the colors and brand icon. 
