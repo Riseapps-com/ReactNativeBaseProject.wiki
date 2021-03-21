@@ -2,7 +2,6 @@
 - [Code Hygiene](Code-Hygiene)
 - [Project Structure](Project-Structure)
 - [Native Projects](Native-Projects)
-- [Assets](Theme)
 - [Tests](Tests)
 - [Best Practices](Best-Practices)
 - [To Read](To-Read)
