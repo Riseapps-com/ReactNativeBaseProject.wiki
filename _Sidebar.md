@@ -1,7 +1,7 @@
 - [Intro](Intro)
 - [Code Hygiene](Code-Hygiene)
 - [Project Structure](Project-Structure)
-- [Native Projects](Native-Projects)
+- [Native Part](Native-Part)
 - [Tests](Tests)
 - [Best Practices](Best-Practices)
 - [To Read](To-Read)
