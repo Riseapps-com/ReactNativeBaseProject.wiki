@@ -1,4 +1,4 @@
-- [General](Getting-Started)
+- [General](General)
 - [Code Hygiene](Code-Hygiene)
 - [Project Structure](Project-Structure)
 - [Native Projects](Native-Projects)
