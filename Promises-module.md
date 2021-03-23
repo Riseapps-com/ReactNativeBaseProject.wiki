@@ -29,7 +29,7 @@ The main purpose of this hook is to retrieve the data asynchronously, using the 
 * `retrieveFn` - the async function which retrieves the data.
 * `retrieveFnDeps` - the async function will be invoked if some item of the dependency array is changed.
 * `defaultValue` - default value for the data.
-* `runOnFocus`- should the async function be invoked everytime screen is focused or not. `False` by default.
+* `runOnFocus`- should the async function be invoked every time a screen is focused, or not. `False` by default.
 
 ## Usage
 
@@ -45,8 +45,8 @@ The main purpose of this hook is to make it possible to call `setTimeout` using 
 
 ## useTimeout(): [withTimeout, cancel]
 
-* withTimeout - the function which receives callback and timeout.
-* cancel - the function which cancels the timeout.
+* `withTimeout` - the function which receives callback and timeout.
+* `cancel` - the function which cancels the timeout.
 
 ## Usage
 
