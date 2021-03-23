@@ -15,7 +15,7 @@ If you are developing a component using `Storybook` then try to check the next c
 4) Without optional props.
 
 # 🏃 Turn on Storybook mode
-Go to this [file](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/storybook/config.ts) and change `USE_STORYBOOK` to `true` and then reload the app.
+Go to [config.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/storybook/config.ts) and change `USE_STORYBOOK` to `true` and then reload the app.
 
 # 🔨 Scripts
 | Script | Description |
