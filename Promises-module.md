@@ -8,7 +8,7 @@ The main purpose of this hook is to introduce the hooks approach for async funct
 * `setResultCallback?: (result: T) => void` - the functions which sets the `T` value which is managed by `useState`. Represents the result which is returned from the async function.
 
 ## Usage
-```js```
+```js
 import { useAsync } from '~modules/promises';
 
 const [isLoading, setIsLoading] = useState<boolean>();
