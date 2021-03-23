@@ -6,3 +6,13 @@ Follow these steps in order to add a new image to the project:
 3) The application supports different sets of images that depend on the current theme. See [Theme](Theme#useTheme) for more detailed information.
 
 # 🔠 Fonts
+
+Follow these steps in order to add a new font to the project:
+1) Add a new font to [assets/fonts](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/assets/fonts);
+2) In order to get access to the fonts from a single place, `getFont` function is used. Add a new value to the `Font` type and then process it in `getFont` function;
+3) Use `getFont` function:
+```js
+import { getFont } from '~assets';
+
+fontFamily: getFont('font')
+```
