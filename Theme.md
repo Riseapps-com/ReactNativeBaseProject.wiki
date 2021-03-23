@@ -40,7 +40,7 @@ export type Theme = {
 
 You could also extend your own theme type.
 
-# useTheme
+# 🖤🤍 useTheme
 
 `useTheme` is a hook that was developed in order to support dynamic changes for the app's theme. It also makes it possible to use `StyleSheet` dynamically.
 
@@ -63,7 +63,7 @@ const [styles, theme, resolvedName] = useTheme(themedStyles);
 * `theme` - is an object that contains theme's colors;
 * `resolvedName` - is a name of the current theme;
 
-# useImages
+# 🖼️ useImages
 
 `useImages` is a hook that was developed in order to support different images based on the current theme.
 
@@ -76,7 +76,7 @@ const images = useImages();
 ```
 2) Use the object with the images.
 
-# Sizes
+# 8️⃣ Sizes
 
 A good practice throughout working with sizes is to keep them in a single file. In the future, it'll be possible to make global changes from a single place. It also helps us to standardize the sizes for the whole application. Use [sizes.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/theme/sizes.ts) in order to keep all the sizes.
 
