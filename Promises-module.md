@@ -7,6 +7,18 @@ The main purpose of this hook is to introduce the hooks approach for async funct
 * `setIsLoadingCallback?: (isLoading: boolean) => void` - the function which sets the boolean value which is managed by `useState`. Represents the loading state.
 * `setResultCallback?: (result: T) => void` - the functions which sets the `T` value which is managed by `useState`. Represents the result which is returned from the async function.
 
+## Usage
+```js```
+import { useAsync } from '~modules/promises';
+
+const [isLoading, setIsLoading] = useState<boolean>();
+const [result, setResult] = useState<T>();
+const doAsync = useAsync();
+const toCall = async () => {
+   ...the body of the async function
+};
+doAsync(toCall, setIsLoading, setResult);
+
 # useRetriever
 
 # UseTimeout
