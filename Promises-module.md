@@ -43,9 +43,9 @@ const [result, isLoadingResult] = useRetriver(() => someAsyncFunction(), [depend
 
 The main purpose of this hook is to make it possible to call `setTimeout` using the hooks approach.
 
-## useTimeout(): [callback, timeout, cancel]
+## useTimeout(): [withTimeout, cancel]
 
-* withTimeout - the callback which should be invoked after the timeout expires.
+* withTimeout - the function which receives callback and timeout.
 * cancel - the function which cancels the timeout.
 
 ## Usage
@@ -55,5 +55,5 @@ import { useTimeout } from '~modules/promises';
 
 const [withTimeout, cancel] = useTimeout();
 
-withTimeshout(() => {}, 1000);
+withTimeout(() => {}, 1000);
 ```
