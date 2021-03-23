@@ -1,7 +1,7 @@
 # 🤔 Intro
 In fact, a splash screen is required for each application, in the case with `react-native`, this is an overlay for the user while the native resources are being loaded. Basically, the most common implementation is a simple screen with the primary color of the product and the brand logo in the center.
 
-# ☎️ Implementation
+# 🧾 Implementation
 Actually, the base project has the implementation for the native splash screens for both platforms and it might be enough to change the colors and brand icon. 
 1) Using `Xcode`, open [BootSplash.storyboard](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/ios/ReactNativeBaseProject/BootSplash.storyboard) and edit the resources;
 2) Using `Android Studio`, open [bootsplash.xml](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/android/app/src/main/res/drawable/bootsplash.xml) and edit the resources.
