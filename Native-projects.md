@@ -1,6 +1,6 @@
 # Recommendations
 
-If you are going to use bare `react-native` then your project will contain native `ios` and `android` projects. Basically, the native projects will be used for different configurations. But despite the fact, that they won't contain a lot of the code, it does make sense to keep them clean and tidy. 
+If you are going to use bare `react-native` then your project will contain native `ios` and `android` projects. Basically, the native projects will be used for different configurations. But despite the fact that they won't contain a lot of the code, it does make sense to keep them clean and tidy. 
 Try to follow the next recommendations:
 * Always add a native code with `Xcode` and `Android Studio`. It'll show you some `warnings` and `errors`;
 * Try not to keep unused or commented code;
