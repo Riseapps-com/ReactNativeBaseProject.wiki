@@ -1,10 +1,13 @@
 # 💁‍♂️ Intro
+
 The application supports multi-theming based on the device theme for both platforms. 
 
 # 🎨 Colors
+
 Use the [colors.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/theme/colors.ts) file in order to add colors. It's recommended to keep the app's colors in this file in order not to repeat them. Otherwise, it'll be impossible to implement multi theming correctly. If you don't know how to choose the name for a color then there is a useful [tool](https://chir.ag/projects/name-that-color/#6195ED) for this.
 
 # 🌓 Theme
+
 The next type is used in order to describe the application theme:
 ```
 export type Theme = {
@@ -38,6 +41,7 @@ export type Theme = {
 You could also extend your own theme type.
 
 # useTheme
+
 `useTheme` is a hook that was developed in order to support dynamic changes for the app's theme. It also makes it possible to use `StyleSheet` dynamically.
 
 In order to use this hook correctly, follow the steps below:
@@ -60,6 +64,7 @@ const [styles, theme, resolvedName] = useTheme(themedStyles);
 * `resolvedName` - is a name of the current theme;
 
 # useImages
+
 `useImages` is a hook that was developed in order to support different images based on the current theme.
 
 If you want to add a new image to the project then add it to `light` and `dark` images in [images.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/assets/images/images.ts).
@@ -72,7 +77,9 @@ const images = useImages();
 2) Use the object with the images.
 
 # Sizes
+
 A good practice throughout working with sizes is to keep them in a single file. In the future, it'll be possible to make global changes from a single place. It also helps us to standardize the sizes for the whole application. Use [sizes.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/theme/sizes.ts) in order to keep all the sizes.
 
 # 📚 Examples
+
 The base project contains a lot of working examples, use this [folder](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/ui/components/Text) as a reference.
