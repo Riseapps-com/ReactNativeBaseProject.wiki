@@ -18,6 +18,7 @@ const toCall = async () => {
    ...the body of the async function
 };
 doAsync(toCall, setIsLoading, setResult);
+```
 
 # useRetriever
 
