@@ -1,5 +1,4 @@
 # useAsync
-
 The main purpose of this hook is to introduce the hooks approach for async functions and connect the results of an async function with the variables that are managed by `useState`.
 
 ## useAsync(toCall, setIsLoadingCallback, setResultCallback)
