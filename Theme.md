@@ -9,7 +9,7 @@ Use the [colors.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/
 # 🌓 Theme
 
 The next type is used in order to describe the application theme:
-```
+```ts
 export type Theme = {
   primary: string;
   accent: string;
@@ -47,7 +47,7 @@ You could also extend your own theme type.
 In order to use this hook correctly, follow the steps below:
 1) Create `styles.ts` file in the component's folder;
 2) Use `styleSheetFactory` function from the `theme` module:
-```
+```ts
 export default styleSheetFactory(theme => ({
   text: {
     color: theme.text,
@@ -56,7 +56,7 @@ export default styleSheetFactory(theme => ({
 ```
 3) `import themedStyles from './styles'` in the component's file;
 4) Use `useTheme` hook:
-```
+```ts
 const [styles, theme, resolvedName] = useTheme(themedStyles);
 ```
 * `styles` - is a style sheet object that is used for styling;
@@ -71,7 +71,7 @@ If you want to add a new image to the project then add it to `light` and `dark` 
 
 In order to use this hook correctly, follow the steps below:
 1) Use `useImages` hook:
-```
+```ts
 const images = useImages();
 ```
 2) Use the object with the images.
