@@ -1,11 +1,13 @@
 # ⚖️ useAsync
 The main purpose of this hook is to introduce the hooks approach for async functions and connect the results of an async function with the internal variables that are managed by the `useState` hook.
 
-## `useAsync(toCall, setIsLoadingCallback, setResultCallback): void`
-
+*Receives:*
 * `toCall` - the async function which should be invoked.
 * `setIsLoadingCallback` - the function which sets the boolean value which is managed by the `useState` hook. Represents the loading state.
-* `setResultCallback` - the functions which sets the `T` value which is managed by the `useState` hook. Represents the result which is returned from the async function.
+* `setResultCallback` - the functions which sets the `T` value which is managed by the `useState` hook. Represents the result that is returned from the async function.
+
+*Returns:*
+* doAsync - the function which will invoke `toCall`.
 
 ## Usage
 ```ts
