@@ -54,7 +54,7 @@ export default styleSheetFactory(theme => ({
   },
 });
 ```
-3) `import themedStyles from './styles'` in the component's file;
+3) ```ts import themedStyles from './styles'``` in the component's file;
 4) Use `useTheme` hook:
 ```ts
 const [styles, theme, resolvedName] = useTheme(themedStyles);
