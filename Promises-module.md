@@ -38,7 +38,7 @@ The main purpose of this hook is to retrieve the data asynchronously, using the 
 
 ### Returns:
 
-* `[result, isResultLoading]` - the result of the async function and the loading state.
+* `[result, isLoadingResult]` - the result of `retrieveFn` and the loading state.
 
 ### Usage
 
