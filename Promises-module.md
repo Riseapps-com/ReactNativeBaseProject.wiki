@@ -12,6 +12,7 @@ The main purpose of this hook is to introduce the hooks approach for async funct
 * `doAsync` - the function which will invoke `toCall`.
 
 ### Usage
+
 ```ts
 import { useAsync } from '~modules/promises';
 
@@ -28,14 +29,18 @@ doAsync(toCall, setIsLoading, setResult);
 
 The main purpose of this hook is to retrieve the data asynchronously, using the hooks approach.
 
-## `useRetriever(retrieveFn, retrieveFnDeps, defaultValue, runOnFocus): [T, boolean]`
+### Receives:
 
 * `retrieveFn` - the async function which retrieves the data.
 * `retrieveFnDeps` - the async function will be invoked if some item of the dependency array is changed.
 * `defaultValue` - default value for the data.
 * `runOnFocus`- should the async function be invoked every time a screen is focused, or not. `false` by default.
 
-## Usage
+### Returns:
+
+* `[result, isResultLoading]` - the result of the async function and the loading state.
+
+### Usage
 
 ```ts
 import { useRetriever } from '~modules/promises';
@@ -47,12 +52,11 @@ const [result, isLoadingResult] = useRetriver(() => someAsyncFunction(), [depend
 
 The main purpose of this hook is to make it possible to call `setTimeout` using the hooks approach.
 
-## `useTimeout(): [withTimeout, cancel]`
+### Returns:
 
-* `withTimeout` - the function which receives callback and timeout.
-* `cancel` - the function which cancels the timeout.
+* `[withTimeout, cancel]` - the function which receives callback and timeout and the function which cancels the timeout.
 
-## Usage
+### Usage
 
 ```ts
 import { useTimeout } from '~modules/promises';
