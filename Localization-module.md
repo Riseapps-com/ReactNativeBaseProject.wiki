@@ -13,14 +13,14 @@ Try to follow the next rules, but remember, that some of them might be changed o
 
 Basically, there are 2 ways, how to use translated strings: 
 1) If you would like to use a translated string internally in the component then your choice will be the `useTranslation` hook. It'll rerender the component if the language is changed, so the localization will be dynamic:
-```js
+```ts
 import { useTranslation } from 'react-i18next';
  
 const { t } = useTranslation();
 const someString = t('userName');
 ```
 2) For the other places, where static translated strings are used, your choice will be the `I18n` object:
-```js
+```ts
 import { I18n } from '~modules/localization';
 
 const someString = I18n.t('userName');
