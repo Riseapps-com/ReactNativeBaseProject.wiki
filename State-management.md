@@ -16,7 +16,7 @@ The main purpose of this type is to implement resetting of all the stores from a
 
 # 🏝️ Remote / Local models
 It's a good practice to have the local models for the data due to the next benefits:
-1) Remote models don't always have the needed structure and you are open;
+1) Remote models don't always have the needed structure;
 2) You are able to move all the business logic to a separate layer and components will just display the data without any additional calculations. It's easier to debug, extend and maintain the code;
 3) You have every chance of creating as few redundant as possible models.
 
