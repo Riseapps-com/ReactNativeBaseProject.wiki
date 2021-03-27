@@ -10,7 +10,7 @@ Try to follow the next recommendations in order to follow the best practices:
 * Try to keep the components that represent screens clean and simple. Don't implement any complex logic, these should be just simple files.
 * Don't put any large objects to navigation params. These should be some primitive variables.
 * Don't put navigation params to the child components. They can be obtained using the `useRoute` hook in child components.
-* If a screen contains some title then send it through the navigation params and then display it in the navigation stack.
+* If a screen contains some title then send it through the navigation params and then display it in the stack navigator.
 
 # 📱 New screen
 In order to add a new screen, follow the next steps:
