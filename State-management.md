@@ -27,4 +27,4 @@ Each store folder might contain all the necessary files with parsers functions.
 You can find a working example in [CountryDetails.tsx](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/countries/components/CountryDetails/index.tsx) component.
 
 # 📺 Example
-Find a full example for [CountriesStore.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/state/stores/countries).
+Find a full example in [countries](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/state/stores/countries) store.
