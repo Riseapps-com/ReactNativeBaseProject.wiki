@@ -21,7 +21,7 @@ It's a good practice to have the local models for the data due to the next benef
 3) You have every chance of creating as few redundant as possible models.
 
 # 🔀 Parsers layer
-Each store folder might contain all the necessary files with parser functions.
+Each store folder might contain all the necessary files with parsers functions.
 
 # ✂️ Usage
 You can find a working example in [CountryDetails](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/countries/components/CountryDetails/index.tsx) component.
