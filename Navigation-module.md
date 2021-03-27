@@ -6,10 +6,17 @@ Try to decompose the stacks of the screens. For example, if your application has
 
 # 📖 Reccomendations
 Try to follow the next recommendations in order to follow the best practices:
-1) Keep all the screens in the `screens` folder;
-2) Try to keep the components that represent screens clean and simple. Don't implement any complex logic, these should be just simple files;
-3) Don't put any large objects to navigation params. These should be some primitive variables;
-4) Don't put navigation params to the child components. They can be obtained using the `useRoute` hook in child components.
+* Keep all the screens in the `screens` folder.
+* Try to keep the components that represent screens clean and simple. Don't implement any complex logic, these should be just simple files.
+* Don't put any large objects to navigation params. These should be some primitive variables.
+* Don't put navigation params to the child components. They can be obtained using the `useRoute` hook in child components.
+* If a screen contains some title then send it through the navigation params and then display it in the navigation stack.
 
 # 📱 New screen
 In order to add a new screen, follow the next steps:
+1) Add a new `constant` that represents the screen to the `config.ts` file. You can check the example for [countries](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/countries/config.ts) module;
+2) Add a new `navigation params` type to `types.ts` file. Check the examples for [countries](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/countries/types.ts) module. It should be `undefined` if the screen doesn't receive any params;
+3) Add `navigation` and `route` types to the `types.ts` file. Check the examples for [countries](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/countries/types.ts) module;
+4) Create a new component that represents a screen and import it in the root `index.ts` file. You can use [CountriesScree](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/countries/screens/CountriesScreen) as an example;
+5) Import `screen name` and `navigation params` to [ApplicationParams.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/navigation/types.ts);
+6) Register a new screen in the `stack navigator`. Check the example for [ApplicationStack](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/navigation/components/ApplicationStack/index.tsx).
