@@ -5,7 +5,7 @@ Nowadays, there is quite a lot of different solutions for state management in Re
 It's important to plan the architecture of the storage from scratch. Perfectly, the storages should be isolated from each other and have as few connections as possible. So, we should strive for this. Try to plan this in the very beginning.
 
 # 📦 Stores
-In order to create new storage, follow the next steps:
+In order to create a new store, follow the next steps:
 1) Create a new folder in [state/stores](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/state/stores);
 2) Create a new file with the class that will implement the `Ressetable` type;
 3) Add a newly created class to [rootStore](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/state/stores/root/rootStore.ts) by the example;
