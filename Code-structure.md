@@ -20,7 +20,7 @@ Following is the basic project structure, describing the directories important f
 ____| index.js
 ```
 
-## ./@types
+`./@types`
 
 Global custom types. Used for example for overriding or extending existing types of some 3rd party package or to add types for libraries without any typescript support.
 
