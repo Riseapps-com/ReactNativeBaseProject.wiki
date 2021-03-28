@@ -6,6 +6,7 @@
 * [Forms](Forms)
 * [Localization module](Localization-module)
 * [Logger module](Logger-module)
+* [Modular system](Modular-system)
 * [Navigation module](Navigation-module)
 * [Promises module](Promises-module)
 * [State management](State-management)
