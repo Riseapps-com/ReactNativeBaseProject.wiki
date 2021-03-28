@@ -24,46 +24,46 @@ ____| index.js
 
 Global custom types. Used for example for overriding or extending existing types of some 3rd party package or to add types for libraries without any typescript support.
 
-## ./__e2e__
+`./__e2e__`
 
 End-to-end tests and their configuration.
 
-## ./__mocks__
+`./__mocks__`
 
 Default mocks of *node_modules* packages.
 
-## ./android
+`./android`
 
 Native android application source code.
 
-## ./assets
+`./assets`
 
 Global static assets (fonts, icons, etc.).
 
-## ./config
+`./config`
 
 Files with configurations for the different parts of the project.
 
-## ./ios
+`./ios`
 
 Native ios application source code.
 
-## ./scripts
+`./scripts`
 
 Different scripts.
 
-## ./src
+`./src`
 
 Application source code.
 
-## ./src/modules
+`./src/modules`
 
 Application modules.
 
-## ./src/theme
+`./src/theme`
 
 Colors, sizes, and other theme-related settings.
 
-## ./index.js
+`./index.js`
 
 Application's entry point.
