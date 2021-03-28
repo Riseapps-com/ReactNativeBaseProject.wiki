@@ -1,8 +1,8 @@
-# 🔭 Intro
+# Intro
 
 Errors module was developed in order to control the errors throughout the app.
 
-# 📱 Error screen
+# Error screen
 
 In the current implementation, if some component caught an error then the [ErrorScreen](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/errors/components/ErrorScreen) would be shown. You can customize it as you need.
 
@@ -35,7 +35,7 @@ This type of error could be used in order to handle any validation errors in the
 * `message` - custom message. `error.message` by default.
 * `details` - custom error details. `{}` by default.
 
-# ⌨️ Usage
+# Usage
 
 At first, you need to implement a function that will parse errors. Use this as an example:
 ```ts
