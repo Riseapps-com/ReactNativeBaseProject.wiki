@@ -34,6 +34,7 @@ export type SomeComponentProps = {
 const SomeComponent: React.FC<SomeConponentProps> = props => {
    return ...;
 }
+```
 
 # 🤔 3rd party libraries
 
