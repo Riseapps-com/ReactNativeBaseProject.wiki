@@ -1,4 +1,4 @@
-# 💁‍♂️ Intro
+# 🤔 Intro
 
 The application supports multi-theming based on the device theme for both platforms. 
 
