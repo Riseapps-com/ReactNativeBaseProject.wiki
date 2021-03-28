@@ -26,7 +26,7 @@ const SomeComponent: React.FC = () => {
 }
 ```
 
-If a component contains some props:
+If a component receives some props:
 ```ts
 export type SomeComponentProps = {
     ...
@@ -40,7 +40,7 @@ const SomeComponent: React.FC<SomeConponentProps> = props => {
 
 Ready to use UI libraries are a matter of dispute. On one hand, they might reduce the resources for development and provide us with the tested UI components. But on the other hand, sometimes it's easier to develop components from scratch without any 3rd party solutions than customize them.
 
-It makes sense to use them if:
+**It makes sense to use them if:**
 * The design of the application follows some design wave. For example, the material design.
 * Your application doesn't contain any ready design and you need to develop it, base on the mockups.
 * You would like to use core components from a 3rd party library and develop the application design base on them.
