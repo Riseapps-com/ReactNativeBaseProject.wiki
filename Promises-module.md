@@ -1,4 +1,4 @@
-# ⚖️ useAsync
+# useAsync
 The main purpose of this hook is to introduce the hooks approach for async functions and connect the results of an async function with the internal variables that are managed by the `useState` hook.
 
 ### Receives:
@@ -25,7 +25,7 @@ const toCall = async () => {
 doAsync(toCall, setIsLoading, setResult);
 ```
 
-# ☁️ useRetriever
+# useRetriever
 
 The main purpose of this hook is to retrieve the data asynchronously, using the hooks approach.
 
@@ -48,7 +48,7 @@ import { useRetriever } from '~modules/promises';
 const [result, isLoadingResult] = useRetriver(() => someAsyncFunction(), [dependency1, dependency2], [], true);
 ```
 
-# ⌛ useTimeout
+# useTimeout
 
 The main purpose of this hook is to make it possible to call `setTimeout` using the hooks approach.
 
