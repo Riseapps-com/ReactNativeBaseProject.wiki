@@ -25,7 +25,7 @@ File `config.ts` contains constants and configuration settings of the module. It
 `config.ts` example:
 
 ```ts
-export const SOME_CONFIG = 60;
+export const SOME_VALUE = 10;
 ```
 
 # Module export declaration
@@ -61,19 +61,17 @@ This is the place for *react-native* components related to this module. Every co
 
 ```
 ./components
-----| SignInButton
-----| SignInForm
-----| SignUpButton
-----| SignUpForm
+----| SomeComponent
+----| AnotherComponent
 ```
 
-`SignInButton` component files structure with `ButtonImage` helper component:
+`SomeComponent` component files structure with `InternalComponent` helper component:
 
 ```
 ./components
-----| SignInButton
+----| SomeComponent
 ----|----| __tests__
-----|----| ButtonImage.tsx
+----|----| InternalComponent.tsx
 ----|----| image.png
 ----|----| index.tsx
 ----|----| styles.ts
@@ -175,12 +173,12 @@ import { useSomeInformation } from '../../hooks';
 The next option is importing code from the same module and same sub-module (eg. from one module's component into another). In this case, we use just plain relative import:
 
 ```ts
-import SignInButton from '../SignInButton';
-import SignOutButton from '../SignOutButton';
+import SomeComponent from '../SomeComponent';
+import AnotherComponent from '../AnotherComponent';
 ```
 
 And last option is the import of code from one module to another. These imports can only import parts declared in the `index.ts` file of the module that we want to import and they use an alias:
 
 ```ts
-import { SignInButton, useSomeInformation, someApi } from '~modules/someModule`;
+import { SomeComponent, useSomeInformation, someApi } from '~modules/someModule`;
 ```
