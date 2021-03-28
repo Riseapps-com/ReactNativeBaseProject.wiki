@@ -20,50 +20,26 @@ Following is the basic project structure, describing the directories important f
 ____| index.js
 ```
 
-`./@types`
+`./@types` - Global custom types. Used for example for overriding or extending existing types of some 3rd party package or to add types for libraries without any typescript support.
 
-Global custom types. Used for example for overriding or extending existing types of some 3rd party package or to add types for libraries without any typescript support.
+`./__e2e__` - End-to-end tests and their configuration.
 
-`./__e2e__`
+`./__mocks__` - Default mocks of *node_modules* packages.
 
-End-to-end tests and their configuration.
+`./android` - Native android application source code.
 
-`./__mocks__`
+`./assets` - Global static assets (fonts, icons, etc.).
 
-Default mocks of *node_modules* packages.
+`./config` - Files with configurations for the different parts of the project.
 
-`./android`
+`./ios` - Native ios application source code.
 
-Native android application source code.
+`./scripts` - Different scripts.
 
-`./assets`
+`./src` - Application source code.
 
-Global static assets (fonts, icons, etc.).
+`./src/modules` - Application modules.
 
-`./config`
+`./src/theme` - Colors, sizes, and other theme-related settings.
 
-Files with configurations for the different parts of the project.
-
-`./ios`
-
-Native ios application source code.
-
-`./scripts`
-
-Different scripts.
-
-`./src`
-
-Application source code.
-
-`./src/modules`
-
-Application modules.
-
-`./src/theme`
-
-Colors, sizes, and other theme-related settings.
-
-`./index.js`
-
-Application's entry point.
+`./index.js` - Application's entry point.
