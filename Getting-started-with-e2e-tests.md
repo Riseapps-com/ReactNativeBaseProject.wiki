@@ -1,4 +1,4 @@
-# 📜 Instruction
+# Instruction
 
 1) Follow `Step 1: Environment Setup` from [detox configuration](https://github.com/wix/Detox/blob/master/docs/Introduction.GettingStarted.md);
 2) Edit the project name in [config/e2e.js](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/config/e2e.js);
