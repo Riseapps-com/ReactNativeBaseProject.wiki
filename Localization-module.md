@@ -34,6 +34,6 @@ If you would like to add a new language to the application, then you need to fol
 
 # Tech stack
 
-1) [react-native-localize](https://github.com/react-native-community/react-native-localize) - checks device language;
-2) [i18next](https://www.i18next.com/) - manages translations;
-3) [react-i18next](https://react.i18next.com/) - introduces the approach using hooks.
+* [react-native-localize](https://github.com/react-native-community/react-native-localize) - checks device language.
+* [i18next](https://www.i18next.com/) - manages translations.
+* [react-i18next](https://react.i18next.com/) - introduces the approach using hooks.
