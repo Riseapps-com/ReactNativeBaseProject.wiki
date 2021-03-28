@@ -1,15 +1,15 @@
-# ℹ️ Intro
+# 🤔 Intro
 
 [Storybook](https://storybook.js.org/) is an open-source tool for developing UI components in isolation for React, Vue, Angular, and more. It makes building stunning UIs organized and efficient.
 
-# 📝 Rules
+# Rules
 
 If you would like to test some component using `Storybook` then you should follow the next rules:
 1) Create `__stories__` folder in the component's folder;
 2) Create a file with the resolution `.stories`, e.g. `MyComponent.stories.tsx`. Otherwise it won't be added to `Storybook` with [react-native-storybook-loader](https://github.com/elderfo/react-native-storybook-loader);
 3) Add a couple of stories for the component with `storiesOf` and `add`.
 
-# 👴 Best practices
+# Best practices
 
 If you are developing a component using `Storybook` then try to check the next cases:
 1) Expected props;
@@ -17,7 +17,7 @@ If you are developing a component using `Storybook` then try to check the next c
 3) Different length of strings for the `Text` in order to make sure that they are cut correctly;
 4) Without optional props.
 
-# 🏃 Turn on Storybook mode
+# Turn on Storybook mode
 
 Go to [config.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/storybook/config.ts) and change `USE_STORYBOOK` to `true` and then reload the app.
 
@@ -29,6 +29,6 @@ Go to [config.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/ma
 | `storybook ` | Runs `Storybook` in the browser and makes it possible to control the components from the browser. |
 | `build-storybook` | Builds `Storybook`. | 
 
-# 📁 Examples
+# Examples
 
 Use [CountriesListItem.stories.tsx](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/countries/components/CountriesListItem/__stories__/CountriesListItem.stories.tsx) as a reference.
