@@ -24,7 +24,7 @@ ____| index.js
 
 Global custom types. Used for example for overriding or extending existing types of some 3rd party package or to add types for libraries without any typescript support.
 
-## ./__mocks__
+## ./__e2e__
 
 End-to-end tests and their configuration.
 
@@ -42,9 +42,9 @@ Global static assets (fonts, icons, etc.).
 
 ## ./config
 
-Files with configurations for different parts of the project.
+Files with configurations for the different parts of the project.
 
-## ./android
+## ./ios
 
 Native ios application source code.
 
