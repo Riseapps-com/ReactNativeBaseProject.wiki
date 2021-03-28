@@ -20,7 +20,8 @@ Following is the basic project structure, describing the directories important f
 ____| index.js
 ```
 
-`./@types` - Global custom types. Used for example for overriding or extending existing types of some 3rd party package or to add types for libraries without any typescript support.
+### `./@types`
+Global custom types. Used for example for overriding or extending existing types of some 3rd party package or to add types for libraries without any typescript support.
 
 `./__e2e__` - End-to-end tests and their configuration.
 
