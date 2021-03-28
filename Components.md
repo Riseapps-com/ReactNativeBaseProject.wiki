@@ -1,4 +1,4 @@
-# 🏖️ Local component
+# Local component
 
 **If a `component` is going to be used:**
 
@@ -6,18 +6,18 @@
 * throughout the app, but it's possible to connect a component with the module then it makes sense to keep it in the `someModule/components/SomeComponent/index.tsx`.
 * only in one component then it makes sense to keep it in the `someModule/components/SomeComponent/AnotherComponent.tsx` file.
 
-# 🌍 Global components
+# Global components
 
 If you understand that a component will be used throughout the app and you can't connect it with some module then it makes sense to keep this component in the `ui` module. The most striking example is styled [Text](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/ui/components/Text).
 
-# 📚 Best practices
+# Best practices
 
 * Try to decompose components as much as possible. It'll be more time-consuming but as a result, your code will be cleaner, extendable, and maintainable.
 * Try to pass as few props as possible. Some of them might be obtained through the `useRoute` hook.
 * Thanks to hooks, it's possible to retrieve the data or use the navigation in any component. Try to keep this in mind. Business logic might be also decomposed. If you notice that a component contains a lot of business logic then it's a good sign to decompose it.
 * Try to use as few styles as possible. It does make sense to implement some containers with predefined styles and then use them throughout the app.
 
-# 👨‍🏫 New component
+# New component
 
 If a component doesn't receive any props:
 ```ts
