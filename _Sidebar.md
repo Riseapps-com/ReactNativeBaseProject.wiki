@@ -1,6 +1,6 @@
 - [Intro](Intro)
 - [Code hygiene](Code-hygiene)
-- [Project structure](Project-structure)
+- [Modules](Modules)
 - [Native side](Native-side)
 - [Tests](Tests)
 - [Best practices](Best-practices)
