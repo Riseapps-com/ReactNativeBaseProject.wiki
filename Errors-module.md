@@ -1,4 +1,4 @@
-# Intro
+# 🤔 Intro
 
 Errors module was developed in order to control the errors throughout the app.
 
