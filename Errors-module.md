@@ -36,3 +36,25 @@ This type of error could be used in order to handle any validation errors in the
 * `details` - custom error details. `{}` by default.
 
 # ⌨️ Usage
+
+At first, you need to implement a function that will parse errors. Use this as an example:
+```ts
+import { errorsUtilities } from '~modules/errors'
+
+export const parseError = (error: unknown) => {
+    const parsedError = errorsUtilities.parseError(error);
+
+    logError(parsedError);
+
+    return parsedError;
+};
+```
+
+Then, throw an error where it's needed:
+```ts
+try {
+   if (someCondition) throw new RuntimeError(someErrorCode);
+} catch(error) {
+    throw parseError(error);
+}
+```
