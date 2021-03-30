@@ -1,5 +1,5 @@
 # 🤔 Intro
-The project has a fully configured linter that includes a lot of plugins, among them:
+The project has a fully configured `ESLint` that includes a lot of plugins, among them:
 
 * `prettier`
 * `@typescript-eslint`
