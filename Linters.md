@@ -17,3 +17,9 @@ It also extends the next configurations:
 * `plugin:react/recommended`
 * `plugin:jest/recommended`
 * `plugin:jest-formatting/recommended`
+
+# 🔨 Scripts
+
+| Script | Description |
+| :--- | :--- |
+| `lint ` | Checks the whole project for compliance with `ESLint` rules. Fixes the places that can be auto-fixed. |
