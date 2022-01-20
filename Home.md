@@ -12,12 +12,11 @@
 7. Configured `localization` module (using `i18next` + `react-i18next` + `react-native-localize`);
 8. Configured `logger` module;
 9. Configured `errors` module;
-10. Uses `mobx` as a state management system;
+10. Uses `recoil` as a state management system;
 11. Implemented `light/dark theme` based on the device theme. Fully dynamic (colors + images);
 12. Implemented `splash screen` on both platforms;
 13. Implemented `app icon` on both platforms;
 14. The project is fully covered with `unit tests` (`jest` + `@testing-library`);
 15. The project is fully covered with `e2e tests` (`detox`);
-16. All the components are developed as separate components with `stories` (`storybook`);
-17. Git hooks (`husky` + `lint-staged`);
-18. A bunch of `scripts`;
+16. Git hooks (`husky` + `lint-staged`);
+17. A bunch of `scripts`;
