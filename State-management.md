@@ -12,4 +12,4 @@ In order to create a new state, follow the next steps:
 You can find a working example in the [useStatusMessage](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/statusMessages/hooks/useStatusMessage.ts) hook and [StatusMessage](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/statusMessages/components/StatusMessage/index.tsx) component.
 
 # Example
-Find a full example in [statusMessage](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/state/statusMessage) state.
+Find a full example in [statusMessage](https://github.com/Riseapps-com/ReactNativeBaseProject/tree/master/src/modules/state/statusMessages) state.
