@@ -1,6 +1,6 @@
 # 🤔 Intro
 
-Even if your application supports only 1 language, it's a good practice to lay the architecture for localization in the very beginning. Then in the future, if another language should be supported you'll just have to add one more JSON file with translations.
+Even if your application supports only 1 language, it's a good practice to lay the architecture out for localization in the very beginning. Then in the future, if another language should be supported you'll just have to add one more JSON file with translations.
 
 # 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Translations
 
