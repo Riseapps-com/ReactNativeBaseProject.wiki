@@ -1,5 +1,5 @@
 # 🤔 Intro
-A logger module was created in order to log debug and error messages from a single place. It also makes the messages more readable and informative.
+A logger module has been created in order to log debug and error messages from a single place. It also makes the messages more readable and informative.
 
 # Usage
 Follow the next steps:
