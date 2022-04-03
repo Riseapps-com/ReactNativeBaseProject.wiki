@@ -8,7 +8,7 @@
 # Tools
 
 For iOS, this nice [tool](https://appicon.co/) might be used in order to generate app icons.
-For Android, if you don't have Android Studio or don't want to use it, then you could use this [tool](https://romannurik.github.io/AndroidAssetStudio/index.html).
+For Android, if you don't have Android Studio or don't want to use it, then you could use this [tool](https://icon.kitchen/).
 
 # Examples
 
