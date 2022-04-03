@@ -6,7 +6,7 @@ The main methods (`get`, `post`, `put`) from the `HTTP` protocol are implemented
 # Layers
 If the API you're using has a different business logic part then you need to separate them between different folders. Let's overview the files from the `countries` folder.
 
-## API layer
+## API
 
 All the `API` requests should be implemented in [countriesApi.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/api/countries/countriesApi.ts) using the methods from the base layer.
 
