@@ -6,7 +6,7 @@ In fact, a splash screen is required for each application, in the case with `rea
 
 Actually, the base project has the implementation for the native splash screens for both platforms and it might be enough to change the colors and brand icon. 
 1) Using `Xcode`, open [BootSplash.storyboard](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/ios/ReactNativeBaseProject/BootSplash.storyboard) and edit the resources;
-2) Using `Android Studio`, open [bootsplash.xml](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/android/app/src/main/res/drawable/bootsplash.xml) and edit the resources.
+2) Using `Android Studio`, open [styles.xml](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/android/app/src/main/res/values/styles.xml) and edit the resources.
 
 # 3rd party solutions
 
