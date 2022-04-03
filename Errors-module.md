@@ -1,6 +1,6 @@
 # 🤔 Intro
 
-Errors module was developed in order to control the errors throughout the app.
+Errors module has been developed in order to control the errors throughout the app.
 
 # Error screen
 
@@ -39,10 +39,10 @@ This type of error could be used in order to handle any validation errors in the
 
 At first, you need to implement a function that will parse errors. Use this as an example:
 ```ts
-import { errorsUtilities } from '~modules/errors'
+import { errorsParsers } from '~modules/errors'
 
 export const parseError = (error: unknown) => {
-    const parsedError = errorsUtilities.parseError(error);
+    const parsedError = errorsParsers.parseError(error);
 
     logError(parsedError);
 
