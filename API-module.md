@@ -20,4 +20,4 @@ All the API-related constants should be kept in [config.ts](https://github.com/R
 
 # Base URL
 
-The base URL can be configured in [axiosBase.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/api/axiosBase.ts).
+The base URL can be configured in [axiosBase.ts](https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/src/modules/api/axiosBase.ts). But the best practice is to keep all the URL files in the env file.
