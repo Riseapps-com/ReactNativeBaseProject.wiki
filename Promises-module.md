@@ -5,9 +5,9 @@ The main purpose of this hook is to introduce the hooks approach for async funct
 
 * `toCall` - the async function which should be invoked.
 * `options`:
-** `setIsLoading` - the function which sets the boolean value which is managed by the `useState` hook. Represents the loading state.
-** `setResult` - the function which sets the `T` value which is managed by the `useState` hook. Represents the result that is returned from the async function.
-** `setError` - the function which sets the `AppError` value which is managed by the `useState` hook. Represent the error that is caused by the async method.
+* `setIsLoading` - the function which sets the boolean value which is managed by the `useState` hook. Represents the loading state.
+* `setResult` - the function which sets the `T` value which is managed by the `useState` hook. Represents the result that is returned from the async function.
+* `setError` - the function which sets the `AppError` value which is managed by the `useState` hook. Represent the error that is caused by the async method.
 
 ### Returns:
 
