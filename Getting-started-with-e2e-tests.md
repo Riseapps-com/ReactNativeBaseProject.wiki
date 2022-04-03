@@ -72,8 +72,7 @@ You can configure different options when you're building the artifacts locally:
 - `shouldRebuildApp` (**no** by default) - the option that decides whether the application will be re-built or not. You have to rebuild the artifacts only if you change some parts of the code.
 - `shouldOpenSimulator` (**yes** by default) - relevant only for the `iOS` platform. The option that decides if the simulator will be opened. It's possible to run the tests without the opened simulator on the `iOS` platform.
 
-<img width="689" alt="Screenshot 2022-02-21 at 17 48 14" src="https://user-images.githubusercontent.com/45354628/154989078-a92b08bb-e1e4-45c6-ba5a-6512c9a63800.png">
-
+<img width="684" alt="Screenshot 2022-04-03 at 16 03 46" src="https://user-images.githubusercontent.com/45354628/161429454-f9bd5a53-e416-4742-801e-9bcff4191373.png">
 
 # CI
 
