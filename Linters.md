@@ -8,6 +8,9 @@ The project has a fully configured `ESLint` that includes a lot of plugins, amon
 * `jest`
 * `jest-formatting`
 * `simple-import-sort`
+* `unused-imports`
+* `sonarjs`
+* `destructuring`
 
 It also extends the next configurations:
 
