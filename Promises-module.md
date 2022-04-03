@@ -44,7 +44,7 @@ The main purpose of this hook is to retrieve the data asynchronously, using the 
 
 ### Returns:
 
-* `[result, isLoadingResult, error, retreiveFn]` - the result of `retrieveFn`, the loading state, an error, and the function for manual retrieving.
+* `[result, isLoadingResult, error, retreiveFn]` - the result of the `retrieveFn`, the loading state, an error, and the function for manual retrieving.
 
 ### Usage
 
@@ -79,7 +79,7 @@ The main purpose of this hook is to make it possible to call `setInterval` using
 
 ### Returns:
 
-* `[withInterval, cancel]` - the function which receives callback and timeout and the function which cancels the timeout.
+* `[withInterval, cancel]` - the function which receives callback and interval and the function which cancels the interval.
 
 ### Usage
 
