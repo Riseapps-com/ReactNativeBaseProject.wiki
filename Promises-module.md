@@ -4,8 +4,10 @@ The main purpose of this hook is to introduce the hooks approach for async funct
 ### Receives:
 
 * `toCall` - the async function which should be invoked.
-* `setIsLoadingCallback` - the function which sets the boolean value which is managed by the `useState` hook. Represents the loading state.
-* `setResultCallback` - the functions which sets the `T` value which is managed by the `useState` hook. Represents the result that is returned from the async function.
+* `options`:
+** `setIsLoading` - the function which sets the boolean value which is managed by the `useState` hook. Represents the loading state.
+** `setResult` - the function which sets the `T` value which is managed by the `useState` hook. Represents the result that is returned from the async function.
+** `setError` - the function which sets the `AppError` value which is managed by the `useState` hook. Represent the error that is caused by the async method.
 
 ### Returns:
 
@@ -18,11 +20,16 @@ import { useAsync } from '~modules/promises';
 
 const [isLoading, setIsLoading] = useState<boolean>();
 const [result, setResult] = useState<T>();
+const [error, setError] = useState
 const doAsync = useAsync();
-const toCall = async () => {
-   ...the body of the async function
-};
-doAsync(toCall, setIsLoading, setResult);
+
+useEffect(() => {
+  const toCall = async () => {
+    ...the body of the async function
+  };
+
+  doAsync(toCall, { setIsLoading, setResult, setError });
+}, [doAsync]);
 ```
 
 # useRetriever
@@ -31,21 +38,21 @@ The main purpose of this hook is to retrieve the data asynchronously, using the 
 
 ### Receives:
 
-* `retrieveFn` - the async function which retrieves the data.
-* `retrieveFnDeps` - the async function will be invoked if some item of the dependency array is changed.
+* `retrieveFn` - the async function which retrieves the data. Should be wrapped to the `useCallback` hook.
 * `defaultValue` - default value for the data.
 * `runOnFocus`- should the async function be invoked every time a screen is focused, or not. `false` by default.
 
 ### Returns:
 
-* `[result, isLoadingResult]` - the result of `retrieveFn` and the loading state.
+* `[result, isLoadingResult, error, retreiveFn]` - the result of `retrieveFn`, the loading state, an error, and the function for manual retrieving.
 
 ### Usage
 
 ```ts
 import { useRetriever } from '~modules/promises';
 
-const [result, isLoadingResult] = useRetriver(() => someAsyncFunction(), [dependency1, dependency2], [], true);
+const retriveFn = useCallback(() => someAsyncFunction(), []);
+const [result, isLoadingResult] = useRetriver(retrieve, undefined, true);
 ```
 
 # useTimeout
@@ -64,4 +71,22 @@ import { useTimeout } from '~modules/promises';
 const [withTimeout, cancel] = useTimeout();
 
 withTimeout(() => {}, 1000);
+```
+
+# useInterval
+
+The main purpose of this hook is to make it possible to call `setInterval` using the hooks approach.
+
+### Returns:
+
+* `[withInterval, cancel]` - the function which receives callback and timeout and the function which cancels the timeout.
+
+### Usage
+
+```ts
+import { useInterval } from '~modules/promises';
+
+const [withInterval, cancel] = useInterval();
+
+withInterval(() => {}, 1000);
 ```
