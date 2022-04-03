@@ -5,13 +5,11 @@ Following is the basic project structure, describing the directories important f
 ```
 ./ReactNativeBaseProject
 ----| @types
-----| __e2e__
+----| e2e
 ----| __mocks__
 ----| android
 ----| assets
-----| config
 ----| ios
-----| scripts
 ----| src
 ----|----| modules
 ----|----|----| countries
@@ -23,7 +21,7 @@ ____| index.js
 ### `./@types`
 Global custom types. Used for example for overriding or extending existing types of some 3rd party package or to add types for libraries without any typescript support.
 
-### `./__e2e__` 
+### `./e2e` 
 End-to-end tests and their configuration.
 
 ### `./__mocks__` 
@@ -35,14 +33,8 @@ Native android application source code.
 ### `./assets` 
 Global static assets (fonts, icons, etc.).
 
-### `./config` 
-Files with configurations for the different parts of the project.
-
 ### `./ios` 
 Native ios application source code.
-
-### `./scripts` 
-Different scripts.
 
 ### `./src` 
 Application source code.
