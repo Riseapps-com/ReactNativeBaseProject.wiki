@@ -1,4 +1,4 @@
-# <img src="https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/ios/ReactNativeBaseProject/Images.xcassets/AppIcon.appiconset/83.png" width="24" /> React Native Base Project
+# <img src="https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/ios/ReactNativeBaseProject/Images.xcassets/AppIcon.appiconset/87.png" width="24" /> React Native Base Project
 
 <img src="https://github.com/Riseapps-com/ReactNativeBaseProject/blob/master/screensDiagram.png" />
 
